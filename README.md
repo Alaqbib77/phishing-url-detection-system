@@ -18,6 +18,14 @@ The extension uses a weighted scoring system that checks for suspicious URL feat
 
 The extension displays the risk level and explains which phishing indicators were found.
 
+## Extension Screenshots
+
+### Low Risk
+![Low Risk Result](low_risk.png)
+
+### High Risk
+![High Risk Result](high_risk.png)
+
 ## Testing
 
 We tested different URLs and checked how the extension handled normal inputs, invalid URLs, and script-style inputs.
