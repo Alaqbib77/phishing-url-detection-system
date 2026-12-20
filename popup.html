@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phishing Link Scanner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h1>Check a link</h1>
+    <p class="hint">Scans the current page, or paste any link. The link is never opened.</p>
+
+    <label for="url">Link to scan</label>
+    <input id="url" type="text" spellcheck="false" autocomplete="off" placeholder="https://example.com/login">
+
+    <button id="scan" type="button">Scan link</button>
+
+    <section id="result" hidden aria-live="polite">
+      <div id="level"></div>
+      <p id="host"></p>
+      <ul id="reasons"></ul>
+      <p id="note"></p>
+    </section>
+
+    <section id="page" hidden>
+      <h2>Links on this page</h2>
+      <p id="pageSummary"></p>
+      <ul id="flaggedList"></ul>
+    </section>
+  </main>
+  <script src="scanner.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

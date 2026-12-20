@@ -1,0 +1,10 @@
+a[data-pls-risk="High"] {
+  outline: 2px solid #b3261e !important;
+  outline-offset: 2px !important;
+  background-color: rgba(179, 38, 30, 0.12) !important;
+}
+a[data-pls-risk="Medium"] {
+  outline: 2px dashed #c27c00 !important;
+  outline-offset: 2px !important;
+  background-color: rgba(194, 124, 0, 0.12) !important;
+}
